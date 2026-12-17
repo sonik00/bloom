@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": 1,
+    "title": "Интерстеллар",
+    "originalTitle": "Interstellar",
+    "year": 2014,
+    "genres": ["Фантастика", "Драма", "Приключения"],
+    "description": "Путешествие за пределы Земли ради будущего человечества.",
+    "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+    "rating": "8.7"
+  },
+  {
+    "id": 2,
+    "title": "Начало",
+    "originalTitle": "Inception",
+    "year": 2010,
+    "genres": ["Фантастика", "Триллер", "Боевик"],
+    "description": "Команда специалистов проникает в чужие сны.",
+    "poster": "https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg",
+    "rating": "8.8"
+  },
+  {
+    "id": 3,
+    "title": "Гарри Поттер и философский камень",
+    "originalTitle": "Harry Potter and the Philosopher's Stone",
+    "year": 2001,
+    "genres": ["Фэнтези", "Приключения"],
+    "description": "Первый год обучения юного волшебника в Хогвартсе.",
+    "poster": "https://image.tmdb.org/t/p/w500/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
+    "rating": "7.6"
+  },
+  {
+    "id": 4,
+    "title": "Побег из Шоушенка",
+    "originalTitle": "The Shawshank Redemption",
+    "year": 1994,
+    "genres": ["Драма"],
+    "description": "История надежды, дружбы и свободы.",
+    "poster": "https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+    "rating": "9.3"
+  },
+  {
+    "id": 5,
+    "title": "Матрица",
+    "originalTitle": "The Matrix",
+    "year": 1999,
+    "genres": ["Фантастика", "Боевик"],
+    "description": "Хакер узнаёт, что привычный мир не таков, каким кажется.",
+    "poster": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg",
+    "rating": "8.2"
+  },
+  {
+    "id": 6,
+    "title": "1+1",
+    "originalTitle": "Intouchables",
+    "year": 2011,
+    "genres": ["Комедия", "Драма"],
+    "description": "Необычная дружба, которая меняет две жизни.",
+    "poster": "https://image.tmdb.org/t/p/w500/1QU7HKgsQbGpzsJbJK4pAVQV9F5.jpg",
+    "rating": "8.5"
+  },
+  {
+    "id": 7,
+    "title": "Титаник",
+    "originalTitle": "Titanic",
+    "year": 1997,
+    "genres": ["Драма", "Мелодрама"],
+    "description": "История любви на борту легендарного лайнера.",
+    "poster": "https://image.tmdb.org/t/p/w500/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+    "rating": "7.9"
+  },
+  {
+    "id": 8,
+    "title": "Пираты Карибского моря",
+    "originalTitle": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "year": 2003,
+    "genres": ["Приключения", "Фэнтези", "Боевик"],
+    "description": "Капитан Джек Воробей отправляется за проклятым сокровищем.",
+    "poster": "https://image.tmdb.org/t/p/w500/z8onk7LV9Mmw6zKz4hT6pzzvmvl.jpg",
+    "rating": "8.1"
+  },
+  {
+    "id": 9,
+    "title": "Зелёная миля",
+    "originalTitle": "The Green Mile",
+    "year": 1999,
+    "genres": ["Драма", "Фэнтези"],
+    "description": "Необыкновенная история, происходящая в тюремном блоке.",
+    "poster": "https://image.tmdb.org/t/p/w500/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
+    "rating": "8.6"
+  },
+  {
+    "id": 10,
+    "title": "Корпорация монстров",
+    "originalTitle": "Monsters, Inc.",
+    "year": 2001,
+    "genres": ["Мультфильм", "Комедия", "Семейный"],
+    "description": "Монстры добывают энергию из детских криков — пока не встречают малышку Бу.",
+    "poster": "https://image.tmdb.org/t/p/w500/sgheSKxZkttIe8ONsf2sWXPgip3.jpg",
+    "rating": "8.1"
+  },
+  {
+    "id": 11,
+    "title": "Достать ножи",
+    "originalTitle": "Knives Out",
+    "year": 2019,
+    "genres": ["Детектив", "Комедия", "Триллер"],
+    "description": "Детектив расследует загадочную смерть писателя.",
+    "poster": "https://image.tmdb.org/t/p/w500/pThyQovXQrw2m0s9x82twj48Jq4.jpg",
+    "rating": "7.9"
+  },
+  {
+    "id": 12,
+    "title": "ВАЛЛ·И",
+    "originalTitle": "WALL-E",
+    "year": 2008,
+    "genres": ["Мультфильм", "Фантастика", "Семейный"],
+    "description": "Маленький робот находит нечто важное для будущего Земли.",
+    "poster": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
+    "rating": "8.4"
+  }
+]

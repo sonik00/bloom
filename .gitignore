@@ -1,0 +1,18 @@
+# Dependencies and local caches
+node_modules/
+npm-debug.log*
+
+# Local and production databases; never commit accounts or user content
+bloom.db
+bloom.db-*
+*.sqlite
+*.sqlite3
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+# Locally uploaded audio is not part of the public repository
+/audio/*
+!/audio/.gitkeep
