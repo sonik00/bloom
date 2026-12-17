@@ -143,6 +143,7 @@ CREATE TABLE IF NOT EXISTS tracks (
     title TEXT NOT NULL,
     artist TEXT NOT NULL,
     album TEXT,
+    storage_path TEXT,
     duration_seconds INTEGER CHECK (duration_seconds IS NULL OR duration_seconds > 0)
 );
 
@@ -334,3 +335,14 @@ CREATE INDEX IF NOT EXISTS posts_author_id_idx ON posts (author_id);
 CREATE INDEX IF NOT EXISTS comments_post_created_idx ON comments (post_id, created_at);
 CREATE INDEX IF NOT EXISTS watchlist_user_status_idx ON watchlist_entries (user_id, status);
 CREATE INDEX IF NOT EXISTS rooms_host_status_idx ON rooms (host_id, status);
+
+-- Persistent login sessions; store only a hash of the browser token.
+CREATE TABLE IF NOT EXISTS auth_sessions (
+    session_id INTEGER PRIMARY KEY AUTOINCREMENT,
+    user_id INTEGER NOT NULL,
+    token_hash TEXT NOT NULL UNIQUE,
+    expires_at TEXT NOT NULL,
+    created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (user_id) REFERENCES users(user_id) ON DELETE CASCADE
+);
+CREATE INDEX IF NOT EXISTS auth_sessions_expiry_idx ON auth_sessions (expires_at);

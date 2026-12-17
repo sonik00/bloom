@@ -21,6 +21,8 @@ try {
   }
   const invitationColumns = db.prepare("PRAGMA table_info(room_invitations)").all().map(column => column.name);
   if (!invitationColumns.includes("note")) db.exec("ALTER TABLE room_invitations ADD COLUMN note TEXT NOT NULL DEFAULT ''");
+  const trackColumns = db.prepare("PRAGMA table_info(tracks)").all().map(column => column.name);
+  if (!trackColumns.includes("storage_path")) db.exec("ALTER TABLE tracks ADD COLUMN storage_path TEXT");
 
   // A small linked sample for every table. INSERT OR IGNORE makes reruns safe.
   db.exec(`

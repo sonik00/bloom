@@ -4,10 +4,11 @@
   "description": "BLOOM project",
   "main": "server.js",
   "scripts": {
-    "start": "node init_db.js && node server.js"
+    "start": "node start.js"
   },
   "dependencies": {
-    "express": "^5.3.0"
+    "express": "^5.3.0",
+    "pg": "^8.16.3"
   },
   "engines": {
     "node": ">=24.0.0"
